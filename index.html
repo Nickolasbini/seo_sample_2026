@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ============================================================
+       BLOCO 1 — TITLE TAG
+       O título que aparece na aba do navegador e no Google.
+       Regras: único por página · palavra-chave no início · até 60 caracteres
+  ============================================================ -->
+
+  <!-- ❌ RUIM -->
+  <!-- <title>Página</title> -->
+
+  <!-- ✅ BOM -->
+  <title>Como Criar um Site do Zero em 2026 – Código Prático</title>
+
+  <!-- ============================================================
+       BLOCO 2 — META DESCRIPTION
+       Texto que pode aparecer abaixo do título no Google.
+       Regras: 1-2 frases · palavra-chave natural · até 160 caracteres · único por página
+  ============================================================ -->
+  <meta name="description" content="Aprenda a criar seu primeiro site do zero usando HTML, CSS e Tailwind CSS. Tutorial passo a passo para iniciantes em 2026, com código fonte no GitHub.">
+
+  <!-- ============================================================
+       BLOCO 3 — META TAGS ESSENCIAIS
+       charset e viewport são obrigatórios em todo site.
+  ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============================================================
+       BLOCO 4 — OPEN GRAPH
+       Controla como o link aparece quando compartilhado no
+       WhatsApp, Instagram, LinkedIn, Twitter etc.
+       Imagem ideal: 1200 x 630 pixels
+  ============================================================ -->
+  <meta property="og:title" content="Como Criar um Site do Zero em 2026 – Código Prático">
+  <meta property="og:description" content="Tutorial completo passo a passo com HTML e Tailwind CSS. Do arquivo vazio ao site no ar em menos de 25 minutos.">
+  <meta property="og:image" content="https://meusite.com/thumbnail-site-2026.jpg">
+  <meta property="og:url" content="https://meusite.com/como-criar-um-site">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Código Prático">
+
+  <!-- ============================================================
+       BLOCO 5 — CANONICAL
+       Indica ao Google qual é a URL "oficial" desta página.
+       Evita conteúdo duplicado quando o mesmo conteúdo
+       pode ser acessado por mais de uma URL.
+  ============================================================ -->
+  <link rel="canonical" href="https://meusite.com/como-criar-um-site">
+
+  <!-- ============================================================
+       BLOCO 6 — FAVICON
+       Ícone que aparece na aba do navegador e nos resultados
+       do Google. Use um .ico ou .png de 32x32 px.
+  ============================================================ -->
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- ============================================================
+       BLOCO 7 — HEADER COM LINKS INTERNOS
+       Anchor text descritivo ajuda o Google a entender
+       para qual conteúdo cada link aponta.
+  ============================================================ -->
+  <header class="bg-white border-b border-gray-200 px-6 py-4">
+    <nav class="max-w-4xl mx-auto flex items-center justify-between">
+      <a href="/" class="text-lg font-semibold text-blue-600">
+        Código Prático
+      </a>
+      <ul class="flex gap-6 text-sm">
+        <!--
+          ❌ RUIM — anchor text genérico
+          <li><a href="/tutoriais">Clique aqui</a></li>
+
+          ✅ BOM — anchor text descritivo
+        -->
+        <li><a href="/tutoriais" class="hover:text-blue-600 transition-colors">Tutoriais HTML</a></li>
+        <li><a href="/projetos" class="hover:text-blue-600 transition-colors">Projetos Práticos</a></li>
+        <li><a href="/sobre" class="hover:text-blue-600 transition-colors">Sobre o Canal</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-12 space-y-20">
+
+    <!-- ============================================================
+         BLOCO 8 — H1 ÚNICO POR PÁGINA
+         Uma única H1 por página — é o título principal do conteúdo.
+         Deve conter a palavra-chave mais importante.
+    ============================================================ -->
+    <section>
+      <div class="mb-4 inline-block bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">
+        ✅ Heading correto
+      </div>
+
+      <!-- ❌ RUIM -->
+      <!-- <h1>Bem-vindo</h1> -->
+      <!-- <h1>Início</h1> -->
+
+      <!-- ✅ BOM — palavra-chave no H1, único na página -->
+      <h1 class="text-3xl font-bold text-gray-900 mb-3">
+        Como Criar um Site do Zero em 2026
+      </h1>
+
+      <p class="text-gray-500 text-sm mb-6">Por Código Prático · 4 de maio de 2026 · 25 min de leitura</p>
+
+      <!-- H2 — subtítulos das seções principais -->
+      <h2 class="text-xl font-semibold text-gray-800 mb-3">
+        O que você vai aprender
+      </h2>
+      <p class="text-gray-600 mb-4">
+        Neste tutorial completo você vai sair do arquivo HTML vazio e terminar com
+        uma URL pública funcionando, com Tailwind CSS, pagamento Pix e SEO aplicado do início.
+      </p>
+
+      <!-- H3 — subtítulo de subseção dentro do H2 -->
+      <h3 class="text-lg font-medium text-gray-700 mb-2">
+        Requisitos antes de começar
+      </h3>
+      <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm">
+        <li>VS Code instalado</li>
+        <li>Conexão com a internet</li>
+        <li>Nenhum conhecimento prévio necessário</li>
+      </ul>
+    </section>
+
+    <!-- ============================================================
+         BLOCO 9 — ALT TEXT EM IMAGENS
+         O Google não vê imagens — ele lê o atributo alt.
+         Alt text também é lido por leitores de tela (acessibilidade).
+    ============================================================ -->
+    <section>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- ❌ RUIM — sem alt ou alt genérico -->
+        <div class="bg-red-50 border border-red-200 rounded-xl p-5">
+          <p class="text-red-700 font-medium text-sm mb-3">❌ Ruim — sem alt descritivo</p>
+          <div class="bg-gray-200 rounded-lg h-32 flex items-center justify-center text-gray-400 text-sm mb-3">
+            [imagem aqui]
+          </div>
+          <code class="text-xs text-red-600 bg-red-100 px-2 py-1 rounded block">
+            <img src="foto.jpg"><br>
+            <img src="foto.jpg" alt="imagem">
+          </code>
+          <p class="text-red-600 text-xs mt-2">Google não entende o conteúdo da imagem.</p>
+        </div>
+
+        <!-- ✅ BOM — alt descritivo e relevante -->
+        <div class="bg-green-50 border border-green-200 rounded-xl p-5">
+          <p class="text-green-700 font-medium text-sm mb-3">✅ Bom — alt descritivo</p>
+          <div class="bg-gray-200 rounded-lg h-32 flex items-center justify-center text-gray-400 text-sm mb-3">
+            [imagem aqui]
+          </div>
+          <code class="text-xs text-green-700 bg-green-100 px-2 py-1 rounded block">
+            <img src="foto.jpg" alt="Tela do VS Code com código HTML aberto"><br>
+          </code>
+          <p class="text-green-700 text-xs mt-2">Google entende: é uma tela de editor com código HTML.</p>
+        </div>
+
+      </div>
+
+      <!-- Imagem decorativa — alt vazio intencional -->
+      <div class="mt-4 bg-gray-100 border border-gray-200 rounded-xl p-4">
+        <p class="text-gray-500 text-sm font-medium mb-2">Imagem decorativa — alt vazio (correto)</p>
+        <code class="text-xs text-gray-600">
+          <img src="fundo-decorativo.png" alt="">;
+          <span class="text-gray-400 ml-2">← alt vazio = diz ao Google que é decoração</span>
+        </code>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BLOCO 10 — LINKS INTERNOS COM ANCHOR TEXT
+         Links internos ajudam o Google a rastrear o site e
+         distribuem autoridade entre as páginas.
+    ============================================================ -->
+    <section>
+      <h2 class="text-xl font-semibold text-gray-800 mb-6">Links Internos</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-red-50 border border-red-200 rounded-xl p-5">
+          <p class="text-red-700 font-medium text-sm mb-3">❌ Anchor text genérico</p>
+          <div class="space-y-2 text-sm">
+            <p>Quer aprender HTML?
+              <a href="/tutoriais" class="text-red-600 underline">Clique aqui</a>
+            </p>
+            <p>Veja o projeto:
+              <a href="/projetos" class="text-red-600 underline">Saiba mais</a>
+            </p>
+          </div>
+          <p class="text-red-500 text-xs mt-3">"Clique aqui" não diz ao Google para onde o link vai.</p>
+        </div>
+
+        <div class="bg-green-50 border border-green-200 rounded-xl p-5">
+          <p class="text-green-700 font-medium text-sm mb-3">✅ Anchor text descritivo</p>
+          <div class="space-y-2 text-sm">
+            <p>
+              <a href="/tutoriais" class="text-blue-600 underline">Aprenda HTML do zero neste tutorial</a>
+            </p>
+            <p>
+              <a href="/projetos" class="text-blue-600 underline">Veja como criar uma landing page completa</a>
+            </p>
+          </div>
+          <p class="text-green-600 text-xs mt-3">O texto descreve exatamente o que o usuário vai encontrar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-blue-50 border border-blue-200 rounded-2xl p-8">
+      <h2 class="text-xl font-semibold text-blue-900 mb-6">
+        Os 7 pontos de SEO que todo site precisa ter
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="flex items-start gap-3">
+          <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">1</span>
+          <div>
+            <p class="font-medium text-blue-900 text-sm">Title tag</p>
+            <p class="text-blue-700 text-xs">Único por página · palavra-chave · até 60 caracteres</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">2</span>
+          <div>
+            <p class="font-medium text-blue-900 text-sm">Meta description</p>
+            <p class="text-blue-700 text-xs">Resumo convincente · até 160 caracteres</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">3</span>
+          <div>
+            <p class="font-medium text-blue-900 text-sm">URL amigável</p>
+            <p class="text-blue-700 text-xs">Hífens · minúsculas · sem parâmetros</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">4</span>
+          <div>
+            <p class="font-medium text-blue-900 text-sm">Headings corretos</p>
+            <p class="text-blue-700 text-xs">H1 único · hierarquia H2/H3 lógica</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">5</span>
+          <div>
+            <p class="font-medium text-blue-900 text-sm">Alt text em imagens</p>
+            <p class="text-blue-700 text-xs">Descreva imagens relevantes · decorativas = alt=""</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">6</span>
+          <div>
+            <p class="font-medium text-blue-900 text-sm">Links internos</p>
+            <p class="text-blue-700 text-xs">Anchor text descritivo · conecte suas páginas</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3 md:col-span-2">
+          <span class="bg-blue-600 text-white text-xs font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 mt-0.5">7</span>
+          <div>
+            <p class="font-medium text-blue-900 text-sm">Open Graph</p>
+            <p class="text-blue-700 text-xs">Preview bonito no WhatsApp e redes sociais · imagem 1200x630</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-blue-200">
+        <p class="text-blue-800 text-sm font-medium">📘 Fonte oficial</p>
+        <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+           target="_blank"
+           class="text-blue-600 text-sm underline">
+          developers.google.com/search/docs/fundamentals/seo-starter-guide
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-gray-200 px-6 py-8 mt-12">
+    <div class="max-w-4xl mx-auto text-center text-gray-400 text-sm">
+      <p>© 2026 Código Prático · <a href="/contato" class="hover:text-blue-600">Entre em contato</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
